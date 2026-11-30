@@ -55,29 +55,6 @@ and start at Phase 3 (see `tcard-casestudy/README.md`).
 See each subfolder's README for the exact requirements of each step.
 
 ---
-
-## Note on the weight scale in Φ_BCD
-
-The paper defines the criterion as (Equation 14)
-
-```
-Phi_BCD(X) = (w1/p) V1(X) + (w2/C(p,2)) V2(X).
-```
-
-The code uses an equivalent legacy scaling with `w2 = 1`:
-
-```
-w1_legacy = w1_paper * (p - 1) / 2.
-```
-
-The published figures, the tuned weights in Section 5.4.2 and the case-study
-weight were all produced on the legacy scale. Multiply a legacy weight by
-`2/(p - 1)` to express it on the paper's scale. To run the simulation on the
-paper's scale instead, set `phi_scaling = "paper"` in the config files. Full
-details are in `tcard-simulation/README.md`.
-
----
-
 ## Data
 
 The case study uses the GSM8K benchmark (Cobbe et al., 2021, *Training
