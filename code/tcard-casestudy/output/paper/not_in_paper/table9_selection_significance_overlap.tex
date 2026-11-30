@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Design-quality diagnostic: agreement between Lasso-selected components (set $L$) and full no-intercept OLS significant components at $p < 0.05$ (set $F$), computed on the same response vector. $|L \cap F|$ counts the components flagged by both analyses---the primary diagnostic. Jaccard $= |L \cap F| / |L \cup F|$ is the agreement rate. Higher values indicate the design supports conclusions that are robust to the choice of estimator. Designs are sorted by $|L \cap F|$ (descending).}
+\label{tab:selection_significance_overlap}
+\begin{tabular}{lccccl}
+\toprule
+Design & $|L|$ & $|F|$ & $|L \cap F|$ & Jaccard & Overlap components \\
+\midrule
+CE-$\Phi_{\mathrm{BCD}}$($w_{q=4}$) & 5 & 4 & 4 & 0.80 & Algebra, DrawTable, StepByStep, SubProblems \\
+CE-$\Phi_{\mathrm{BCD}}$($w_{q=3}$) & 8 & 3 & 3 & 0.38 & Algebra, DrawTable, ReadCarefully \\
+CE-UE($s^2$) & 2 & 2 & 2 & 1.00 & Algebra, DrawTable \\
+CE-$\Phi_p$ & 2 & 2 & 2 & 1.00 & Algebra, DrawTable \\
+CE-$\Phi_{\mathrm{BCD}}$(default) & 1 & 1 & 1 & 1.00 & Algebra \\
+CE-$V_2$ & 1 & 1 & 1 & 1.00 & Algebra \\
+random & 3 & 1 & 1 & 0.33 & Algebra \\
+CE-$\Phi_{\mathrm{BCD}}$($w_{q=5}$) & 4 & 0 & 0 & 0.00 & $\emptyset$ \\
+greedy-rep-pair & 4 & 0 & 0 & 0.00 & $\emptyset$ \\
+\bottomrule
+\end{tabular}
+\end{table*}

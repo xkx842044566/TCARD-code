@@ -1,0 +1,91 @@
+loaded 9 library modules from /stat-nx1/stat/home/grad/kexinx/TCARD/Simulation_clean/R
+
+== 0. Library layout ==
+PASS  R/ contains exactly the nine library modules
+PASS  no library module re-loads the library
+
+== 1. Feasibility of every construction ==
+PASS  random: row sums all equal k
+PASS  random: dimensions
+PASS  random: entries are 0/1
+PASS  greedy_rep: row sums all equal k
+PASS  greedy_rep: dimensions
+PASS  greedy_rep: entries are 0/1
+PASS  greedy_rep_pair: row sums all equal k
+PASS  greedy_rep_pair: dimensions
+PASS  greedy_rep_pair: entries are 0/1
+
+== 2. Structural summaries ==
+PASS  r = column sums
+PASS  diag(Lambda) = r
+PASS  sum(r) = n k
+PASS  V1 matches the direct formula
+PASS  V2 matches the direct formula
+PASS  V1_min <= V1 for any feasible design
+
+== 3. B1/B2 against a balanced reference ==
+PASS  B1(X_full) = B1_ref
+PASS  B2(X_full) = B2_ref
+PASS  efficiencies equal 1 at full balance
+
+== 4. Criterion conventions ==
+PASS  Phi_BCD is lower for the greedy-pair design than for random
+PASS  all registered criteria return one finite or Inf value
+PASS  criterion_profile names its columns obj_<criterion>
+
+== 5. Incremental swap deltas equal full recomputation ==
+PASS  delta_V1 exact over 200 random swaps
+PASS  delta_V2 exact over 200 random swaps
+PASS  delta Phi_BCD exact over 200 random swaps
+
+== 6. Search behaviour ==
+PASS  CE does not increase Phi_BCD [paper]
+PASS  CE returns a feasible design [paper]
+PASS  reported obj equals a fresh recomputation [paper]
+PASS  CE does not increase Phi_BCD [legacy]
+PASS  CE returns a feasible design [legacy]
+PASS  reported obj equals a fresh recomputation [legacy]
+PASS  CE(V1) feasible and finite
+PASS  CE(V2) feasible and finite
+PASS  CE(phip) feasible and finite
+PASS  CE(maximin) feasible and finite
+PASS  CE(Essq) feasible and finite
+
+== 7. Weight scaling ==
+PASS  paper and legacy scalings agree after the stated conversion
+PASS  UE(s^2) weights are positive when p > 4k - 3
+PASS  UE(s^2) weights are NA when p <= 4k - 3
+
+== 8. Reproducibility ==
+PASS  same seed gives the same design
+PASS  stream_seed is deterministic
+PASS  stream_seed separates streams
+PASS  stream_seed separates replications
+PASS  with_seed restores the caller's RNG state
+
+== 9. Diagnostics contract ==
+PASS  diagnostics return identical key sets across designs
+PASS  no duplicated diagnostic keys
+PASS  projection columns present for q = 3,4,5
+PASS  shared seed gives paired projection subsets
+
+== 10. Scenario grid ==
+PASS  grid has p x (n/p) x (k/p) rows
+PASS  k = round(k/p * p) by default
+PASS  legacy grid uses k = p/2 - 1 at k/p = 0.5
+
+== 11. Screening pipeline ==
+PASS  screening output is one row
+PASS  screening is deterministic given the plan
+PASS  expected screening column names present
+PASS  F1 lies in [0,1]
+PASS  the same plan is applied to different designs
+
+== 12. End-to-end scenario ==
+PASS  one row per replication x method
+PASS  identifier columns present
+PASS  metrics are numeric
+PASS  scenario is reproducible for a fixed (seed_base, job_id)
+PASS  a different job_id gives different draws
+
+all checks passed

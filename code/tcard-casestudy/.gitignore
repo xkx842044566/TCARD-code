@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+
+# Generated outputs. designs.json and the paper artifacts are committed
+# (see the negations below) so the pipeline is reproducible from Phase 3 on.
+output/*
+!output/designs/
+output/designs/*
+!output/designs/designs.json
+!output/designs/w1_star.json
+!output/paper/
+
+# Datasets are redistributed from openai/gsm8k, not vendored here.
+data/*.jsonl

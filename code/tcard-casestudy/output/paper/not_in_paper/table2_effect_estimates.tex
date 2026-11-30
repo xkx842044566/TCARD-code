@@ -1,0 +1,27 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{OLS-refit effect estimates (in accuracy \%) for all 15 prompt components across designs. Bold = component selected by the design's Lasso screening. Dashes indicate zero-valued estimates.}
+\label{tab:effect_estimates}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Component & CE-$\Phi_{\mathrm{BCD}}$($w_{q=3}$) & CE-$\Phi_{\mathrm{BCD}}$($w_{q=4}$) & CE-$\Phi_{\mathrm{BCD}}$($w_{q=5}$) & CE-$\Phi_{\mathrm{BCD}}$(default) & CE-UE($s^2$) & CE-$V_2$ & CE-$\Phi_p$ & greedy-rep-pair & random \\
+\midrule
+StepByStep & --- & $\mathbf{+2.67}$ & --- & --- & --- & --- & --- & $\mathbf{+3.64}$ & --- \\
+ExpertRole & $\mathbf{+2.14}$ & --- & --- & --- & --- & --- & --- & --- & --- \\
+OneExample & --- & --- & --- & --- & --- & --- & --- & --- & $\mathbf{+3.16}$ \\
+ReadCarefully & $\mathbf{+3.93}$ & --- & --- & --- & --- & --- & --- & --- & --- \\
+Verify & $\mathbf{-2.26}$ & --- & --- & --- & --- & --- & --- & --- & --- \\
+Restate & $\mathbf{+2.72}$ & --- & --- & --- & --- & --- & --- & --- & --- \\
+Units & --- & $\mathbf{-0.53}$ & --- & --- & --- & --- & --- & --- & --- \\
+Estimate & --- & --- & --- & --- & --- & --- & --- & --- & --- \\
+DrawTable & $\mathbf{-3.98}$ & $\mathbf{-1.46}$ & $\mathbf{-1.42}$ & --- & $\mathbf{-2.02}$ & --- & $\mathbf{-2.15}$ & $\mathbf{-3.14}$ & $\mathbf{-1.68}$ \\
+ShowArith & --- & --- & $\mathbf{-2.30}$ & --- & --- & --- & --- & --- & --- \\
+Algebra & $\mathbf{-7.79}$ & $\mathbf{-5.99}$ & $\mathbf{-4.51}$ & $\mathbf{-3.11}$ & $\mathbf{-3.77}$ & $\mathbf{-3.46}$ & $\mathbf{-2.21}$ & $\mathbf{-3.91}$ & $\mathbf{-3.36}$ \\
+SubProblems & --- & $\mathbf{+4.01}$ & --- & --- & --- & --- & --- & --- & --- \\
+Concise & $\mathbf{+2.33}$ & --- & --- & --- & --- & --- & --- & $\mathbf{+2.92}$ & --- \\
+DoubleCheck & --- & --- & --- & --- & --- & --- & --- & --- & --- \\
+Summary & $\mathbf{+2.44}$ & --- & $\mathbf{+5.90}$ & --- & --- & --- & --- & --- & --- \\
+\bottomrule
+\end{tabular}
+\end{table*}

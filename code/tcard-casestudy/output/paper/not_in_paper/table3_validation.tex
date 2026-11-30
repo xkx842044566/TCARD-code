@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Validation of screening predictions, aggregated across $S=10$ independent validation seeds. For each design, the \emph{positive} prompt activates the three components with the largest $\hat\beta_{\mathrm{full}}$ and the \emph{negative} prompt activates the three most negative (both chosen once from the screening fit and therefore constant across seeds). Each seed samples a fresh $M_{\mathrm{val}}=400$ problems from the GSM8K test split (disjoint from the training split used in screening). $\Delta_{+}$ is the per-seed difference (positive prompt accuracy $-$ baseline accuracy), averaged across seeds; it measures how much the design's positive picks actually help. $\Delta_{-}$ is (baseline $-$ negative prompt accuracy), averaged across seeds; it measures how much the design's negative picks actually hurt. Both are reported so that a positive value indicates predictively correct screening. The gap ($\Delta_{+} + \Delta_{-}$, modulo seed pairing) is retained for reference. Mean baseline accuracy across seeds: $83.00\%$. Designs are ranked by mean gap.}
+\label{tab:validation}
+\begin{tabular}{l l l r r r}
+\toprule
+Design & Positive & Negative & $\Delta_{+}$ (\%) & $\Delta_{-}$ (\%) & Gap (\%) \\
+\midrule
+CE-$\Phi_{\mathrm{BCD}}$($w_{q=5}$) & \{Summary, DoubleCheck, StepByStep\} & \{Algebra, DrawTable, OneExample\} & $+1.80\pm1.61$ & $+7.10\pm2.00$ & $+10.50\pm1.94$ \\
+CE-$\Phi_{\mathrm{BCD}}$($w_{q=4}$) & \{SubProblems, StepByStep, ShowArith\} & \{Algebra, DrawTable, Units\} & $+1.10\pm1.26$ & $+6.10\pm1.43$ & $+9.90\pm1.20$ \\
+CE-$\Phi_p$ & \{Units, Verify, StepByStep\} & \{DrawTable, Algebra, ExpertRole\} & $-0.30\pm1.25$ & $+6.70\pm0.80$ & $+7.70\pm1.33$ \\
+CE-$V_2$ & \{ShowArith, ReadCarefully, StepByStep\} & \{Algebra, DrawTable, Verify\} & $+0.30\pm1.16$ & $+5.30\pm1.27$ & $+7.10\pm1.72$ \\
+random & \{DoubleCheck, Restate, SubProblems\} & \{Algebra, DrawTable, ExpertRole\} & $+1.10\pm1.29$ & $+6.70\pm0.80$ & $+7.10\pm1.39$ \\
+CE-UE($s^2$) & \{SubProblems, Concise, DoubleCheck\} & \{Algebra, DrawTable, Verify\} & $-0.80\pm1.23$ & $+5.30\pm1.27$ & $+4.60\pm2.03$ \\
+greedy-rep-pair & \{ExpertRole, Verify, ShowArith\} & \{Algebra, DrawTable, Units\} & $-2.10\pm1.43$ & $+6.20\pm1.42$ & $+4.00\pm1.51$ \\
+CE-$\Phi_{\mathrm{BCD}}$($w_{q=3}$) & \{ReadCarefully, Concise, Restate\} & \{Algebra, DrawTable, Verify\} & $-3.10\pm0.89$ & $+5.30\pm1.27$ & $+1.00\pm1.62$ \\
+CE-$\Phi_{\mathrm{BCD}}$(default) & \{OneExample, ExpertRole, Summary\} & \{Algebra, StepByStep, ReadCarefully\} & $-0.40\pm0.92$ & $+4.20\pm0.96$ & $-0.30\pm1.39$ \\
+\bottomrule
+\end{tabular}
+\end{table*}

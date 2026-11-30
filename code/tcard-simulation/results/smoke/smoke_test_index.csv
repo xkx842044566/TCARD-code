@@ -1,0 +1,4 @@
+"job_id","n","p","k","status","file","minutes"
+1,30,20,2,"ok","smoke_test_n30p20k2_job001.rds",0.576775725682577
+2,30,20,5,"ok","smoke_test_n30p20k5_job002.rds",0.941626071929932
+3,30,20,9,"ok","smoke_test_n30p20k9_job003.rds",1.54395597378413

@@ -1,0 +1,27 @@
+loaded 9 library modules from /stat-nx1/stat/home/grad/kexinx/TCARD/Simulation_clean/R
+2026-08-16 16:22:22 config    : /stat-nx1/stat/home/grad/kexinx/TCARD/Simulation_clean/config/smoke_test.R
+2026-08-16 16:22:22 label     : smoke_test
+2026-08-16 16:22:22 outdir    : /stat-nx1/stat/home/grad/kexinx/TCARD/Simulation_clean/results/smoke
+2026-08-16 16:22:22 jobs      : 3
+2026-08-16 16:22:22 R per job : 2
+2026-08-16 16:22:22 workers   : 3
+2026-08-16 16:22:22 seed_base : 321
+2026-08-16 16:22:22 phi scale : legacy
+2026-08-16 16:22:22 starting 3 workers (this is the step that hangs if the node cannot connect to itself)
+starting worker pid=1156176 on localhost:11821 at 16:22:26.192
+starting worker pid=1156204 on localhost:11821 at 16:22:27.585
+starting worker pid=1156232 on localhost:11821 at 16:22:28.973
+2026-08-16 16:22:29 workers up
+2026-08-16 16:22:29 library loaded on all workers
+2026-08-16 16:22:29 backend ready, starting jobs
+2026-08-16 16:24:35 done: 3 ok, 0 failed
+2026-08-16 16:24:35 outputs in /stat-nx1/stat/home/grad/kexinx/TCARD/Simulation_clean/results/smoke
+Error in unserialize(node$con) : error reading from connection
+Calls: workRSOCK ... doTryCatch -> recvData -> recvData.SOCK0node -> unserialize
+Execution halted
+Error in unserialize(node$con) : error reading from connection
+Calls: workRSOCK ... doTryCatch -> recvData -> recvData.SOCK0node -> unserialize
+Execution halted
+Error in unserialize(node$con) : error reading from connection
+Calls: workRSOCK ... doTryCatch -> recvData -> recvData.SOCK0node -> unserialize
+Execution halted

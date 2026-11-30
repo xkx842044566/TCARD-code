@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering
+\caption{Design diagnostics and screening-quality summaries for the prompt-component case study ($n=25$, $p=15$, $k=3$). $V_1$ and $V_2$ are replication imbalance and pairwise concurrence dispersion (lower is better). $R^2_{\mathrm{refit}}$ is the $R^2$ of OLS refit on the Lasso-selected support; $R^2_{\mathrm{full}}$ is the $R^2$ of the full no-intercept OLS on all $p=15$ main effects. `SE ratio' is the largest-to-smallest standard-error ratio across components, computed over Lasso-selected components for the refit and over all $p=15$ components for the full OLS; the ideal value is 1. `---' indicates fewer than two components with positive SE (ratio undefined). The rightmost block counts components flagged by each analysis: `\#Lasso' is the number of Lasso-selected components, `\#OLS sig' is the number of components significant in the full OLS at $p<0.05$, and `\#Overlap' is the number of components flagged by both. Higher overlap indicates that the two analyses agree---a design-quality property.}
+\label{tab:design_and_screening}
+\begin{tabular}{lrr rr rr rrr}
+\toprule
+ & & & \multicolumn{2}{c}{Lasso + OLS refit} & \multicolumn{2}{c}{Full OLS} & \multicolumn{3}{c}{Counts} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-10}
+Design & $V_1$ & $V_2$ & $R^2_{\mathrm{refit}}$ & SE ratio & $R^2_{\mathrm{full}}$ & SE ratio & \#Lasso & \#OLS sig & \#Overlap \\
+\midrule
+CE-$\Phi_{\mathrm{BCD}}$($w_{q=3}$) & 0.00 & 34.00 & 0.911 & 1.15 & 0.950 & 1.26 & 8 & 3 & 3 \\
+CE-$\Phi_{\mathrm{BCD}}$($w_{q=4}$) & 0.00 & 24.00 & 0.861 & 1.05 & 0.936 & 1.16 & 5 & 4 & 4 \\
+CE-$\Phi_{\mathrm{BCD}}$($w_{q=5}$) & 0.00 & 46.00 & 0.608 & 1.16 & 0.843 & 1.37 & 4 & 0 & 0 \\
+CE-$\Phi_{\mathrm{BCD}}$(default) & 0.00 & 28.00 & 0.182 & --- & 0.791 & 1.21 & 1 & 1 & 1 \\
+CE-UE($s^2$) & 2.00 & 26.00 & 0.407 & 1.08 & 0.867 & 1.18 & 2 & 2 & 2 \\
+CE-$V_2$ & 4.00 & 28.00 & 0.279 & --- & 0.741 & 1.33 & 1 & 1 & 1 \\
+CE-$\Phi_p$ & 2.00 & 32.00 & 0.332 & 1.00 & 0.838 & 1.19 & 2 & 2 & 2 \\
+greedy-rep-pair & 2.00 & 54.00 & 0.659 & 1.06 & 0.789 & 7.63 & 4 & 0 & 0 \\
+random & 40.00 & 138.00 & 0.516 & 1.16 & 0.836 & 2.87 & 3 & 1 & 1 \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,90 @@
+\begin{table}[t]
+\centering
+\caption{Two-way interactions selected by Lasso (CV) when both main effects and pairwise interactions are included as candidate terms. Only interactions with pairwise concurrence $\lambda_{ij} \geq 2$ are estimable under the TCARD constraint and are included in the candidate set. $\hat\beta_{OLS}$ is the OLS-refit coefficient on the joint main + interaction model. Designs that selected no interactions are omitted.}
+\label{tab:interactions}
+\begin{tabular}{llrr}
+\toprule
+Design & Interaction & $\lambda_{ij}$ & $\hat\beta_{OLS}$ \\
+\midrule
+CE-$\Phi_{\mathrm{BCD}}$($w_{q=3}$) & Verify$\times$Algebra & 2 & $-5.588$ \\
+ & Estimate$\times$DrawTable & 2 & $-4.196$ \\
+ & ExpertRole$\times$SubProblems & 2 & $+3.146$ \\
+ & ExpertRole$\times$Summary & 2 & $+2.785$ \\
+ & Verify$\times$Restate & 3 & $+2.625$ \\
+ & DrawTable$\times$SubProblems & 2 & $-2.510$ \\
+ & Estimate$\times$Summary & 2 & $+2.194$ \\
+ & Algebra$\times$DoubleCheck & 2 & $-1.955$ \\
+ & ShowArith$\times$Concise & 2 & $+1.639$ \\
+ & DrawTable$\times$Algebra & 2 & $-1.447$ \\
+ & Units$\times$Summary & 2 & $-1.324$ \\
+ & StepByStep$\times$ExpertRole & 3 & $+1.172$ \\
+ & OneExample$\times$Units & 3 & $+0.778$ \\
+ & ShowArith$\times$DoubleCheck & 2 & $+0.742$ \\
+\addlinespace
+CE-$\Phi_{\mathrm{BCD}}$($w_{q=4}$) & StepByStep$\times$Verify & 2 & $+3.230$ \\
+ & SubProblems$\times$Summary & 2 & $+2.779$ \\
+ & ExpertRole$\times$Algebra & 2 & $-2.490$ \\
+ & ExpertRole$\times$SubProblems & 2 & $+2.469$ \\
+ & Verify$\times$DrawTable & 2 & $-1.835$ \\
+ & ShowArith$\times$SubProblems & 2 & $+1.398$ \\
+ & StepByStep$\times$Concise & 2 & $+1.143$ \\
+ & Units$\times$Summary & 2 & $-0.972$ \\
+ & DrawTable$\times$Concise & 2 & $-0.466$ \\
+ & Verify$\times$Algebra & 2 & $+0.127$ \\
+\addlinespace
+CE-$\Phi_{\mathrm{BCD}}$($w_{q=5}$) & ExpertRole$\times$ShowArith & 2 & $-8.818$ \\
+ & StepByStep$\times$Restate & 2 & $+4.984$ \\
+ & SubProblems$\times$Summary & 3 & $+4.603$ \\
+ & DoubleCheck$\times$Summary & 3 & $+3.619$ \\
+ & OneExample$\times$Algebra & 2 & $-3.362$ \\
+ & OneExample$\times$Concise & 2 & $-2.471$ \\
+\addlinespace
+CE-UE($s^2$) & DrawTable$\times$Algebra & 2 & $-4.772$ \\
+ & Verify$\times$Summary & 3 & $+4.000$ \\
+ & ExpertRole$\times$DrawTable & 2 & $-3.706$ \\
+ & Concise$\times$DoubleCheck & 2 & $+3.472$ \\
+ & ShowArith$\times$SubProblems & 2 & $+2.972$ \\
+ & Verify$\times$Algebra & 2 & $-2.811$ \\
+ & ExpertRole$\times$Restate & 2 & $+2.500$ \\
+ & Units$\times$Algebra & 3 & $-1.083$ \\
+ & StepByStep$\times$SubProblems & 2 & $-1.050$ \\
+\addlinespace
+CE-$V_2$ & ShowArith$\times$SubProblems & 3 & $+4.569$ \\
+ & ReadCarefully$\times$DoubleCheck & 2 & $+2.974$ \\
+ & Estimate$\times$DrawTable & 2 & $-2.862$ \\
+ & Algebra$\times$SubProblems & 3 & $-2.264$ \\
+ & Verify$\times$SubProblems & 3 & $-2.006$ \\
+ & StepByStep$\times$ExpertRole & 2 & $+1.984$ \\
+ & Algebra$\times$DoubleCheck & 2 & $-1.766$ \\
+ & StepByStep$\times$Concise & 3 & $+1.657$ \\
+ & StepByStep$\times$DrawTable & 3 & $+1.644$ \\
+ & Units$\times$SubProblems & 2 & $+1.308$ \\
+ & Verify$\times$DoubleCheck & 2 & $-1.247$ \\
+ & StepByStep$\times$ReadCarefully & 2 & $+0.997$ \\
+\addlinespace
+CE-$\Phi_p$ & ShowArith$\times$SubProblems & 2 & $+3.735$ \\
+ & StepByStep$\times$ReadCarefully & 2 & $+3.735$ \\
+ & ExpertRole$\times$DrawTable & 2 & $-2.148$ \\
+ & ExpertRole$\times$ShowArith & 2 & $-1.555$ \\
+\addlinespace
+greedy-rep-pair & StepByStep$\times$ShowArith & 4 & $+5.574$ \\
+ & DrawTable$\times$ShowArith & 2 & $-4.320$ \\
+ & DoubleCheck$\times$Summary & 2 & $+4.138$ \\
+ & Restate$\times$DrawTable & 4 & $-3.875$ \\
+ & StepByStep$\times$Concise & 2 & $+1.686$ \\
+ & ReadCarefully$\times$DrawTable & 2 & $-1.535$ \\
+\addlinespace
+random & DrawTable$\times$Algebra & 3 & $-4.928$ \\
+ & StepByStep$\times$Concise & 2 & $+3.817$ \\
+ & Estimate$\times$Algebra & 3 & $-2.978$ \\
+ & StepByStep$\times$Restate & 2 & $+2.573$ \\
+ & SubProblems$\times$Summary & 3 & $+2.423$ \\
+ & OneExample$\times$Verify & 3 & $+2.247$ \\
+ & StepByStep$\times$DrawTable & 3 & $-1.629$ \\
+ & DoubleCheck$\times$Summary & 3 & $+1.575$ \\
+ & ReadCarefully$\times$DrawTable & 4 & $-1.505$ \\
+ & Units$\times$ShowArith & 2 & $-0.983$ \\
+ & Estimate$\times$Concise & 3 & $-0.846$ \\
+\bottomrule
+\end{tabular}
+\end{table}

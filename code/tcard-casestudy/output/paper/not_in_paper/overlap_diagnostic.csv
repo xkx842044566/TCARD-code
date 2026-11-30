@@ -1,0 +1,10 @@
+design,n_lasso_selected,lasso_pos,lasso_neg,full_pos,full_neg,overlap_pos,overlap_neg,overlap_total,gap_mean,gap_se
+CE_phi_tuned_3,8,"ReadCarefully,Restate,Summary","Algebra,DrawTable,Verify","ReadCarefully,Concise,Restate","Algebra,DrawTable,Verify",2,3,5,1.0,1.6193277068654826
+CE_phi_tuned_4,5,"SubProblems,StepByStep","Algebra,DrawTable,Units","SubProblems,StepByStep,ShowArith","Algebra,DrawTable,Units",2,3,5,9.9,1.1967548714010827
+CE_phi_tuned_5,4,Summary,"Algebra,ShowArith,DrawTable","Summary,DoubleCheck,StepByStep","Algebra,DrawTable,OneExample",1,2,3,10.5,1.9393584277051807
+CE_phi_default,1,,Algebra,"OneExample,ExpertRole,Summary","Algebra,StepByStep,ReadCarefully",0,1,1,-0.3,1.3908430696683374
+CE_Essq,2,,"Algebra,DrawTable","SubProblems,Concise,DoubleCheck","Algebra,DrawTable,Verify",0,2,2,4.6,2.028683207293725
+CE_V2,1,,Algebra,"ShowArith,ReadCarefully,StepByStep","Algebra,DrawTable,Verify",0,1,1,7.1,1.7220788470785986
+CE_phip,2,,"Algebra,DrawTable","Units,Verify,StepByStep","DrawTable,Algebra,ExpertRole",0,2,2,7.7,1.3253930234714026
+greedy_rep_pair,4,"StepByStep,Concise","Algebra,DrawTable","ExpertRole,Verify,ShowArith","Algebra,DrawTable,Units",0,2,2,4.0,1.5129074290546956
+random,3,OneExample,"Algebra,DrawTable","DoubleCheck,Restate,SubProblems","Algebra,DrawTable,ExpertRole",0,2,2,7.1,1.386041525752786

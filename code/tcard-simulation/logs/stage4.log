@@ -1,0 +1,43 @@
+read 70 files, 16800 rows
+kept w1type = 'one': 8640 of 16800 rows
+cells required: 12; present: 12
+wrote figures/relimp_archive_np1p5.pdf
+wrote figures/relimp_archive_np1p5.csv
+read 1 files, 300 rows
+cells required: 12; present: 1
+MISSING (these lines will have fewer points than the axis suggests):
+  p n_over_p k_ratio
+ 20      1.5    0.10
+ 60      1.5    0.10
+ 80      1.5    0.10
+ 20      1.5    0.25
+ 40      1.5    0.25
+ 60      1.5    0.25
+ 80      1.5    0.25
+ 20      1.5    0.50
+ 40      1.5    0.50
+ 60      1.5    0.50
+ 80      1.5    0.50
+skipping k/p levels with no data: 0.25, 0.5
+`geom_line()`: Each group consists of only one observation.
+ℹ Do you need to adjust the group aesthetic?
+`geom_line()`: Each group consists of only one observation.
+ℹ Do you need to adjust the group aesthetic?
+`geom_line()`: Each group consists of only one observation.
+ℹ Do you need to adjust the group aesthetic?
+`geom_line()`: Each group consists of only one observation.
+ℹ Do you need to adjust the group aesthetic?
+`geom_line()`: Each group consists of only one observation.
+ℹ Do you need to adjust the group aesthetic?
+`geom_line()`: Each group consists of only one observation.
+ℹ Do you need to adjust the group aesthetic?
+`geom_line()`: Each group consists of only one observation.
+ℹ Do you need to adjust the group aesthetic?
+`geom_line()`: Each group consists of only one observation.
+ℹ Do you need to adjust the group aesthetic?
+`geom_line()`: Each group consists of only one observation.
+ℹ Do you need to adjust the group aesthetic?
+`geom_line()`: Each group consists of only one observation.
+ℹ Do you need to adjust the group aesthetic?
+wrote figures/relimp_newrun_np1p5.pdf
+wrote figures/relimp_newrun_np1p5.csv

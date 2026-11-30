@@ -1,0 +1,50 @@
+# =============================================================================
+# TCARD prompt-component screening case study
+# Single source of truth for every constant that appears in the paper.
+# Nothing below may be redefined inside a script.
+# =============================================================================
+
+design:
+  p: 15            # candidate prompt components
+  k: 5             # components active per run (TCARD cardinality constraint)
+  n: 21            # runs per design
+  # (n, p, k) = (21, 15, 5) admits the exact BIBD (v,b,r,k,lambda)=(15,21,7,5,2):
+  #   r_bar     = n*k/p            = 7   (integer, so V1 = 0 is attainable)
+  #   lambda_bar= n*k*(k-1)/p/(p-1)= 2   (integer, so V2 = 0 is attainable)
+
+model:
+  name: "llama3.1:8b"
+  temperature: 0.0
+  max_tokens: 1024
+  endpoint: "http://localhost:11434/api/chat"
+  request_timeout_s: 120
+
+pilot:                       # Phase 0
+  problems: 50               # M_0
+  seed: 1998
+  split: "train"
+  baseline_repeats: 1
+  effect_threshold: 1.0      # |delta| in percentage points to call a component active
+
+screening:                   # Phase 3, the main experiment
+  problems: 300              # M
+  seed: 20260408
+  split: "train"
+
+validation:                  # Phase 5
+  problems: 100              # M_val
+  split: "test"              # disjoint from the screening split
+  prompt_cardinality: 3      # NOT the design k; validation prompts activate 3 components
+  seeds: [41, 136, 270, 313, 576, 1000, 1728, 2717, 3140, 8886]
+
+analysis:                    # Phase 4
+  lasso_cv_folds: 5
+  lasso_random_state: 42
+  lasso_selection_threshold: 0.5   # |beta_hat| above which a component counts as selected
+  lasso_max_iter: 10000
+
+runtime:
+  delay_between_problems_s: 0.1
+  max_consecutive_failures: 3
+  crash_wait_s: 60
+  llm_max_retries: 3

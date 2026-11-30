@@ -1,0 +1,7 @@
+# smoke_test  started 2026-08-16 16:22:29  jobs=3  workers=3
+2026-08-16 16:23:00  START job   1  n=30   p=20  k=2  
+2026-08-16 16:23:01  START job   2  n=30   p=20  k=5  
+2026-08-16 16:23:02  START job   3  n=30   p=20  k=9  
+2026-08-16 16:23:35  DONE  job   1     0.6 min  smoke_test_n30p20k2_job001.rds
+2026-08-16 16:23:57  DONE  job   2     0.9 min  smoke_test_n30p20k5_job002.rds
+2026-08-16 16:24:34  DONE  job   3     1.5 min  smoke_test_n30p20k9_job003.rds

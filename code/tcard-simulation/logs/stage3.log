@@ -1,0 +1,47 @@
+loaded 9 library modules from /stat-nx1/stat/home/grad/kexinx/TCARD/Simulation_clean/R
+2026-08-16 16:28:33 config    : /stat-nx1/stat/home/grad/kexinx/TCARD/Simulation_clean/config/exp1_main_comparison.R
+2026-08-16 16:28:33 label     : exp1_main_comparison
+2026-08-16 16:28:33 outdir    : /stat-nx1/stat/home/grad/kexinx/TCARD/Simulation_clean/results/one
+2026-08-16 16:28:33 jobs      : 1
+2026-08-16 16:28:33 R per job : 30
+2026-08-16 16:28:33 workers   : 8
+2026-08-16 16:28:33 seed_base : 321
+2026-08-16 16:28:33 phi scale : legacy
+2026-08-16 16:28:33 starting 8 workers (this is the step that hangs if the node cannot connect to itself)
+starting worker pid=1157381 on localhost:11749 at 16:28:37.581
+starting worker pid=1157409 on localhost:11749 at 16:28:39.079
+starting worker pid=1157437 on localhost:11749 at 16:28:40.474
+starting worker pid=1157465 on localhost:11749 at 16:28:42.072
+starting worker pid=1157494 on localhost:11749 at 16:28:43.583
+starting worker pid=1157522 on localhost:11749 at 16:28:45.065
+starting worker pid=1157550 on localhost:11749 at 16:28:46.567
+starting worker pid=1157579 on localhost:11749 at 16:28:47.975
+2026-08-16 16:28:48 workers up
+2026-08-16 16:28:48 library loaded on all workers
+2026-08-16 16:28:49 backend ready, starting jobs
+2026-08-16 19:40:36 done: 1 ok, 0 failed
+2026-08-16 19:40:36 outputs in /stat-nx1/stat/home/grad/kexinx/TCARD/Simulation_clean/results/one
+Error in unserialize(node$con) : error reading from connection
+Calls: workRSOCK ... doTryCatch -> recvData -> recvData.SOCK0node -> unserialize
+Execution halted
+Error in unserialize(node$con) : error reading from connection
+Calls: workRSOCK ... doTryCatch -> recvData -> recvData.SOCK0node -> unserialize
+Execution halted
+Error in unserialize(node$con) : error reading from connection
+Calls: workRSOCK ... doTryCatch -> recvData -> recvData.SOCK0node -> unserialize
+Execution halted
+Error in unserialize(node$con) : error reading from connection
+Calls: workRSOCK ... doTryCatch -> recvData -> recvData.SOCK0node -> unserialize
+Execution halted
+Error in unserialize(node$con) : error reading from connection
+Calls: workRSOCK ... doTryCatch -> recvData -> recvData.SOCK0node -> unserialize
+Execution halted
+Error in unserialize(node$con) : error reading from connection
+Calls: workRSOCK ... doTryCatch -> recvData -> recvData.SOCK0node -> unserialize
+Execution halted
+Error in unserialize(node$con) : error reading from connection
+Calls: workRSOCK ... doTryCatch -> recvData -> recvData.SOCK0node -> unserialize
+Execution halted
+Error in unserialize(node$con) : error reading from connection
+Calls: workRSOCK ... doTryCatch -> recvData -> recvData.SOCK0node -> unserialize
+Execution halted
